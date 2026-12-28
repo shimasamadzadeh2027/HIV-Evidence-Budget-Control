@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+results/
+figures/
+data/stafford_table2.csv
+data/actg315_transcription.txt
+data/actg315_viral_load.csv
+data/ACTG315LongitudinalDataViralLoadData.txt
